@@ -16,5 +16,6 @@ To use your own ad account, sign up at [plainrouter.com](https://plainrouter.com
 - [PHP SDK](https://github.com/plainrouter/sdk-php)
 - [Homebrew tap](https://github.com/plainrouter/homebrew-tap)
 - [Documentation](https://plainrouter.com/docs)
-- [Free browser-local ad checker](https://plainrouter.com/tools/meta-ad-checker)
+- [Free browser-local Meta CAPI tools (payload validator, fbp/fbc debugger, dedup checker)](https://plainrouter.com/tools)
+- [Meta Ads MCP prompt & audit playbooks](https://plainrouter.com/library/meta-ads-mcp-prompts)
 - [Website](https://plainrouter.com)
