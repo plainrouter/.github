@@ -19,3 +19,5 @@ To use your own ad account, sign up at [plainrouter.com](https://plainrouter.com
 - [Free browser-local Meta CAPI tools (payload validator, fbp/fbc debugger, dedup checker)](https://plainrouter.com/tools)
 - [Meta Ads MCP prompt & audit playbooks](https://plainrouter.com/library/meta-ads-mcp-prompts)
 - [Website](https://plainrouter.com)
+
+- [plainrouter/meta-capi-nextjs-starter](https://github.com/plainrouter/meta-capi-nextjs-starter): Minimal Next.js App Router Meta CAPI + Pixel `event_id` deduplication starter.
