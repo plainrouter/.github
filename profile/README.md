@@ -21,3 +21,4 @@ To use your own ad account, sign up at [plainrouter.com](https://plainrouter.com
 - [Website](https://plainrouter.com)
 
 - [plainrouter/meta-capi-nextjs-starter](https://github.com/plainrouter/meta-capi-nextjs-starter): Minimal Next.js App Router Meta CAPI + Pixel `event_id` deduplication starter.
+- **[meta-capi-stripe-starter](https://github.com/plainrouter/meta-capi-stripe-starter)** - Zero-dependency Node.js Stripe checkout and renewal webhooks to Meta CAPI starter with HMAC verification and Pixel `event_id` deduplication.
