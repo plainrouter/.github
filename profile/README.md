@@ -22,3 +22,5 @@ To use your own ad account, sign up at [plainrouter.com](https://plainrouter.com
 
 - [plainrouter/meta-capi-nextjs-starter](https://github.com/plainrouter/meta-capi-nextjs-starter): Minimal Next.js App Router Meta CAPI + Pixel `event_id` deduplication starter.
 - **[meta-capi-stripe-starter](https://github.com/plainrouter/meta-capi-stripe-starter)** - Zero-dependency Node.js Stripe checkout and renewal webhooks to Meta CAPI starter with HMAC verification and Pixel `event_id` deduplication.
+- **[meta-lead-ads-webhook-starter](https://github.com/plainrouter/meta-lead-ads-webhook-starter)** - Zero-dependency Node.js Meta Lead Ads `leadgen` webhook, Graph API fetcher, and CRM CAPI `lead_id` starter.
+- **[meta-capi-woocommerce-starter](https://github.com/plainrouter/meta-capi-woocommerce-starter)** - HPOS-safe WooCommerce PHP snippet + Node.js order webhook to Meta CAPI starter with `wc_order_<id>` deduplication.
